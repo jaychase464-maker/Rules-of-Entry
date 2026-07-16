@@ -6,6 +6,15 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/_Project/Scenes/Frontend/ROE_Boot.unity
+    guid: 7298e5ace09c4504890d193f45cba2ff
+  - enabled: 1
+    path: Assets/_Project/Scenes/Frontend/ROE_MainMenu.unity
+    guid: b59eccda693cc4f40a853ecc3261e850
+  - enabled: 1
+    path: Assets/_Project/Scenes/Frontend/ROE_MainMenuHandoff.unity
+    guid: bf0d7b979366b594184a30ff8d27af3c
+  - enabled: 1
     path: Assets/OutdoorsScene.unity
     guid: 8124e5870f4fd4c779e7a5f994e84ad1
   m_configObjects:
